@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Millie's Adventures</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Millie's Adventures">
+<meta name="theme-color" content="#5bbf4a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" type="image/png" href="icon-180.png">
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%; overflow: hidden;
+    background: #5bbf4a;
+    touch-action: none; overscroll-behavior: none;
+    -webkit-user-select: none; user-select: none;
+    -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent;
+  }
+  canvas { display: block; position: fixed; left: 0; top: 0; touch-action: none; }
+  #dinoName {
+    position: fixed; display: none; z-index: 2;
+    font: 700 24px "Chalkboard SE", "Comic Sans MS", "Avenir Next", sans-serif;
+    text-align: center; color: #3b2a1a;
+    background: #fffdf3; border: 4px solid #e0c68a; border-radius: 18px;
+    padding: 6px 10px; outline: none; box-sizing: border-box;
+    -webkit-user-select: text; user-select: text;
+  }
+</style>
+</head>
+<body>
+<canvas id="game"></canvas>
+<input id="dinoName" type="text" maxlength="12" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="Name me!">
+<script src="game.js"></script>
+<script>
+  if ('serviceWorker' in navigator && location.protocol === 'https:') {
+    navigator.serviceWorker.register('sw.js').catch(function () {});
+  }
+</script>
+</body>
+</html>
