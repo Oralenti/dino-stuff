@@ -1,5 +1,5 @@
 // Offline support: serve the cached game at once, refresh the cache in the background.
-const CACHE = 'dino-stuff-v1';
+const CACHE = 'dino-stuff-v2';
 const FILES = ['./', 'index.html', 'game.js', 'manifest.webmanifest', 'icon-180.png', 'icon-512.png'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));

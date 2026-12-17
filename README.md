@@ -1,6 +1,6 @@
 # Millie's Adventures
 
-An original dinosaur game for the iPad, for ages 5–8. Lead your dinosaur around, collect eggs that hatch into a line of babies, and bump into smaller packs to win their babies. Grow from a baby dino to a raptor to a T. rex across nine levels in the jungle, the desert and the volcano.
+An original dinosaur game for the iPad, for ages 5–8. Lead your dinosaur around, collect eggs that hatch into a line of babies, and bump into smaller packs to win their babies. Grow from a baby dino to a raptor, a T. rex and finally a dragon across twelve levels in the jungle, the desert, the volcano and the snowy mountains. Each level is a little harder than the last.
 
 - Play: open the GitHub Pages address in Safari on the iPad, then Share → Add to Home Screen. After the first visit it works offline.
 - Steer: hold a finger on the screen and the dinosaur runs toward it (arrow keys on a computer).
